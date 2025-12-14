@@ -68,6 +68,16 @@ Remove `pyaudio==0.2.14` from requirements.txt and remove speech recognition cod
 4. Click "Simplify Report"
 5. Listen to or download MP3 output
 
+## 🖼️ Preview
+
+### Home & Report Simplification
+![Home](assets/home.png)
+
+### Policies & Benefits
+![Policies](assets/policies.png)
+
+
+
 ## Notes
 
 - Input is trimmed to 10,000 characters max for performance
